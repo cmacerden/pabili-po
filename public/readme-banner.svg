@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Pabili Po!</title>
+  <desc id="desc">A smiling shopping bag under a striped sari-sari store awning. May bibili. May pasabay.</desc>
+  <defs>
+    <pattern id="awning" width="80" height="40" patternUnits="userSpaceOnUse">
+      <path fill="#e75a3b" d="M0 0h40v21a20 15 0 0 1-40 0z"/>
+      <path fill="#f5bd43" d="M40 0h40v21a20 15 0 0 1-40 0z"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="260" rx="20" fill="#f8f1df"/>
+  <path d="M20 0h960q20 0 20 20v18H0V20Q0 0 20 0" fill="url(#awning)"/>
+  <g transform="translate(112 66) rotate(-8 74 79)">
+    <path d="M40 49C32 0 109 0 103 49" fill="none" stroke="#246b45" stroke-width="10" stroke-linecap="round"/>
+    <path d="M17 43Q16 38 24 38h103q7 0 8 8l10 98q1 10-11 10H19q-10 0-9-10z" fill="#246b45"/>
+    <path d="M51 68v14m39-14v14M42 100q27 32 57 0" fill="none" stroke="#f8f1df" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#174e34">
+    <text x="310" y="131" font-size="76" font-weight="900" letter-spacing="-4">Pabili Po<tspan fill="#e75a3b">!</tspan></text>
+    <text x="314" y="179" font-size="29" font-weight="700">May bibili. May pasabay.</text>
+    <text x="315" y="214" font-size="18" fill="#485747">Your barkada’s cravings, all in one place.</text>
+  </g>
+  <path d="M312 190q110 8 270-1" fill="none" stroke="#f5bd43" stroke-width="5" stroke-linecap="round"/>
+</svg>
